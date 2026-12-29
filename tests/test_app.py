@@ -11,4 +11,4 @@ def test_home_page():
     response = tester.get('/', content_type='text/html')
 
     assert response.status_code == 200
-    assert b"Hello DevOps!" in response.data
+    assert b"Hello Agile!" in response.data
